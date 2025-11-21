@@ -69,4 +69,4 @@ Demonstration of **Visitor Isolation**: A ping from the Guest Wi-Fi to the Inter
 
 ---
 
-*Designed by [Your Name]*
+*Designed by Duneth Widanapathirana*
