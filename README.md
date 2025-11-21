@@ -19,7 +19,7 @@ As the **Chief Network Architect**, I designed and implemented a scalable, high-
 * **Core Sites (Rome, Toronto, Bangkok):** Utilized a **3-Tier Architecture** (Core, Distribution, Access) with redundant EtherChannel links to prevent single points of failure.
 * **Branch Sites (Cairo, Peru, Oslo):** Implemented a **Collapsed Core** design for cost-efficiency while maintaining VLAN segmentation.
 
-![Global Topology](screenshots/01_global_topology.png)
+![Global Topology](WCPA-Enterprise-Network/screenshots/01_global_topology.png)
 *Figure 1: Global Network Topology showing EIGRP and BGP domains.*
 
 ### **Routing Strategy**
@@ -48,15 +48,15 @@ To ensure long-term scalability, I implemented a custom **VLSM** scheme:
 
 ### **Global Connectivity (Peru to Oslo)**
 Successfully traced a packet from South America to Northern Europe, traversing multiple routing domains.
-![Connectivity Proof](screenshots/03_connectivity_proof.png)
+![Connectivity Proof](WCPA-Enterprise-Network/screenshots/03_connectivity_proof.png)
 
 ### **Routing Table (Hybrid Protocol)**
 Evidence of **BGP (B)**, **EIGRP (D)**, and **Static (S)** routes populating the routing table at HQ.
-![Routing Table](screenshots/02_routing_proof.png)
+![Routing Table](WCPA-Enterprise-Network/screenshots/02_routing_proof.png)
 
 ### **Security Enforcement (ACLs)**
 Demonstration of **Visitor Isolation**: A ping from the Guest Wi-Fi to the Internal Staff network is rejected.
-![Security Proof](screenshots/04_security_proof.png)
+![Security Proof](WCPA-Enterprise-Network/screenshots/04_security_proof.png)
 
 ---
 
